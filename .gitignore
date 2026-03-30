@@ -1,0 +1,25 @@
+# Python environments
+venv/
+.venv/
+env/
+/bin/
+/lib/
+/lib64/
+/include/
+/scripts/
+pyvenv.cfg
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Large boundary data (keep satellite/ version if needed, or ignore all)
+# pincode_boundary.geojson
+# data/
